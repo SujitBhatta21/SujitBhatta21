@@ -41,7 +41,7 @@
 
 <div align="center">
 
-### GitHub stats
+<!-- ### GitHub stats
 
 ![GitHub Metrics](https://raw.githubusercontent.com/SujitBhatta21/SujitBhatta21/main/github-metrics.svg)
 
@@ -50,6 +50,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SujitBhatta21/SujitBhatta21/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/SujitBhatta21/SujitBhatta21/output/github-snake.svg" alt="Contribution graph snake animation" />
-</picture>
+</picture> -->
 
 </div>
